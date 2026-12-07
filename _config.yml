@@ -12,7 +12,7 @@ booking_url: "https://cal.com/nettscience-analytics-zmu3dk/30min"        # paste
 form_endpoint: "https://formspree.io/f/xbgyjvzn"      # paste your Formspree form address here, e.g. https://formspree.io/f/abcdwxyz
 linkedin_url: ""       # your LinkedIn company page address
 headshot: ""           # e.g. /assets/img/raja-bhat.jpg once you upload the photo
-gtm_id: ""             # Google Tag Manager ID, e.g. GTM-XXXXXXX
+gtm_id: "GTM-KVCRRXZP"             # Google Tag Manager ID, e.g. GTM-XXXXXXX
 midas_url: "https://midas.nettscience.com"
 
 # ---- Technical settings (no need to change) ----
