@@ -1,0 +1,37 @@
+---
+layout: default
+title: "Case studies | NettScience"
+description: "Eight examples of marketing data science and research turning data into decisions, from churn and attribution to forecasting and journey analytics."
+permalink: /case-studies/
+redirect_from:
+  - /case-studies
+---
+{% assign all = site.case_studies | sort: "order" %}
+<section class="hero hero--page">
+  <div class="container">
+    <h1>Real problems. Clear results.</h1>
+    <p class="lead">Over 15 years we have worked with agencies and brands across telecom, financial services, e-commerce, education, FMCG and pharmaceuticals. Here are eight examples.</p>
+  </div>
+</section>
+<section class="section section--tint">
+  <div class="container">
+    <div class="chips" role="group" aria-label="Filter case studies">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="data" aria-pressed="false">Data science</button>
+      <button class="chip" type="button" data-filter="research" aria-pressed="false">Research</button>
+      <button class="chip" type="button" data-filter="strategy" aria-pressed="false">Marketing strategy</button>
+    </div>
+    <div class="case-grid">
+      {% for c in all %}
+      <article class="card case-tile" data-type="{{ c.type }}">
+        <p class="sector">{{ c.sector }} &middot; {{ c.type_label }}</p>
+        <h3>{{ c.title }}</h3>
+        <p class="figure">{{ c.figure }}</p>
+        <p class="line">{{ c.line }}</p>
+        <a class="card-link" href="{{ c.url }}">Read more &rarr;</a>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% include cta-band.html heading="Have a similar problem?" text="Tell us the decision, and we will tell you how we would approach it." %}

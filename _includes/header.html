@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/" aria-label="NettScience home">Nett<span>Science</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Main">
+      <a href="/"{% if page.url == '/' %} class="active" aria-current="page"{% endif %}>Home</a>
+      <a href="/services/"{% if page.url == '/services/' %} class="active" aria-current="page"{% endif %}>Services</a>
+      <a href="/how-we-work/"{% if page.url == '/how-we-work/' %} class="active" aria-current="page"{% endif %}>How we work</a>
+      <a href="/case-studies/"{% if page.url contains '/case-studies/' %} class="active"{% endif %}>Case studies</a>
+      <a href="/about/"{% if page.url == '/about/' %} class="active" aria-current="page"{% endif %}>About</a>
+      <a href="/blog/"{% if page.url contains '/blog/' %} class="active"{% endif %}>Blog</a>
+      <a class="btn btn-gold nav-cta" href="/contact/#book">Book a Call</a>
+    </nav>
+    <a class="btn btn-gold header-cta" href="/contact/#book">Book a Call</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+  </div>
+</header>

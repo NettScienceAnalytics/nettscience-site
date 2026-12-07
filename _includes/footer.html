@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="logo logo--light" href="/" aria-label="NettScience home">Nett<span>Science</span></a>
+      <p class="footer-meta">{% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a> &middot; {% endif %}Bengaluru, India</p>
+    </div>
+    <div class="footer-links">
+      <p>
+        <a href="{{ site.midas_url }}">MIDAS</a> &middot;
+        <a href="/blog/">Blog</a>{% if site.linkedin_url != "" %} &middot;
+        <a href="{{ site.linkedin_url }}" rel="noopener">LinkedIn</a>{% endif %} &middot;
+        <a href="/privacy/">Privacy</a> &middot;
+        <a href="/accessibility/">Accessibility</a>
+      </p>
+      <p class="copyright">&copy; {{ site.time | date: "%Y" }} NettScience</p>
+    </div>
+  </div>
+</footer>

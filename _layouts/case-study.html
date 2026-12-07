@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% assign all = site.case_studies | sort: "order" %}
+{% assign prev_o = page.order | minus: 1 %}{% assign next_o = page.order | plus: 1 %}
+<section class="hero hero--detail">
+  <div class="container">
+    <a class="crumb" href="/case-studies/">&larr; All case studies</a>
+    <p class="eyebrow eyebrow--gold">{{ page.sector }} &middot; {{ page.type_label }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.line }}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="case-body">
+      <div><h2>The challenge</h2><p>{{ page.challenge }}</p></div>
+      <div><h2>What we did</h2><p>{{ page.did }}</p></div>
+      <div><h2>The result</h2><p>{{ page.result }}</p></div>
+    </div>
+  </div>
+</section>
+<section class="section section--tint">
+  <div class="container">
+    <h2 class="section-title">Results at a glance</h2>
+    <div class="stat-grid">
+      {% for s in page.stats %}<div class="stat"><b>{{ s.figure }}</b><span>{{ s.label }}</span></div>{% endfor %}
+    </div>
+    <div class="prev-next">
+      {% for c in all %}{% if c.order == prev_o %}<a href="{{ c.url }}">&larr; {{ c.title }}</a>{% endif %}{% endfor %}
+      {% for c in all %}{% if c.order == next_o %}<a href="{{ c.url }}">{{ c.title }} &rarr;</a>{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% include cta-band.html heading="Have a similar problem?" text="Tell us the decision, and we will tell you how we would approach it." %}

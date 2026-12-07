@@ -1,0 +1,33 @@
+# NettScience website settings (GitHub Pages + Jekyll)
+# After editing this file, GitHub rebuilds the site in about a minute.
+
+title: NettScience
+description: Marketing, data science and research from one team. We help agencies and marketing leaders turn data into decisions.
+url: "https://www.nettscience.com"
+lang: en-GB
+
+# ---- Things you will fill in (leave "" to hide) ----
+email: "analytics@nettscience.com"              # your business contact email. Type it between the quotes. It then appears in the footer, contact page and privacy page.
+booking_url: ""        # paste your booking calendar link here (Calendly, Cal.com, Google Calendar). Leave "" for the email fallback.
+form_endpoint: ""      # paste your Formspree form address here, e.g. https://formspree.io/f/abcdwxyz
+linkedin_url: ""       # your LinkedIn company page address
+headshot: ""           # e.g. /assets/img/raja-bhat.jpg once you upload the photo
+gtm_id: ""             # Google Tag Manager ID, e.g. GTM-XXXXXXX
+midas_url: "https://midas.nettscience.com"
+
+# ---- Technical settings (no need to change) ----
+plugins:
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+collections:
+  case_studies:
+    output: true
+    permalink: /case-studies/:name/
+
+permalink: /blog/:title/
+exclude:
+  - README.md
+  - HOW_TO_UPDATE.md
+  - Gemfile
+  - Gemfile.lock

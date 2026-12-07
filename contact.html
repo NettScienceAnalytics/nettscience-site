@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Contact | NettScience"
+description: "Book a call with NettScience or send us a message. Tell us the marketing decision you need to make and we will say how we can help."
+permalink: /contact/
+redirect_from:
+  - /contact-us/
+  - /contact
+---
+<section class="hero hero--page">
+  <div class="container">
+    <h1>Tell us the decision on your desk.</h1>
+    <p class="lead">A short call is enough to see whether we can help.</p>
+    <div class="btn-row"><a class="btn btn-gold btn-lg" href="#book">Book a Call</a></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div id="book">
+      <h2>Book a Call</h2>
+      <p class="prose">Pick a time that suits you.</p>
+      {% if site.booking_url != "" %}
+      <iframe class="book-embed" src="{{ site.booking_url }}" title="Book a call with NettScience" loading="lazy"></iframe>
+      {% else %}
+      <div class="book-box"><p>The booking calendar will appear here.</p>{% if site.email != "" %}<p>Meanwhile, email <a href="mailto:{{ site.email }}">{{ site.email }}</a> and we will find a time.</p>{% endif %}</div>
+      {% endif %}
+    </div>
+    <div>
+      <h2>Send a message</h2>
+      <form id="contact-form" action="{{ site.form_endpoint }}" method="POST" novalidate>
+        <p class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <div class="form-field"><label class="sr-only" for="f-name">Name</label><input id="f-name" name="name" type="text" placeholder="Name" autocomplete="name" required></div>
+        <div class="form-field"><label class="sr-only" for="f-email">Work email</label><input id="f-email" name="email" type="email" placeholder="Work email" autocomplete="email" required></div>
+        <div class="form-field"><label class="sr-only" for="f-company">Company</label><input id="f-company" name="company" type="text" placeholder="Company" autocomplete="organization"></div>
+        <div class="form-field"><label class="sr-only" for="f-role">I am a</label>
+          <select id="f-role" name="role"><option value="" disabled selected>I am a...</option><option>Digital agency</option><option>Brand or marketing team</option><option>Other</option></select></div>
+        <div class="form-field"><label class="sr-only" for="f-msg">What decision are you trying to make?</label><textarea id="f-msg" name="message" placeholder="What decision are you trying to make?"></textarea></div>
+        <button class="btn btn-teal btn-lg" type="submit">Send message</button>
+        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="details-strip">
+  <div class="container">
+    {% if site.email != "" %}<a href="mailto:{{ site.email }}">{{ site.email }}</a> &nbsp;&middot;&nbsp; {% endif %}Bengaluru, India. We work with clients worldwide. &nbsp;&middot;&nbsp; <a href="{{ site.midas_url }}">MIDAS</a>
+  </div>
+</section>

@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<section class="hero hero--page">
+  <div class="container">
+    <p class="eyebrow eyebrow--gold">{{ page.date | date: "%-d %B %Y" }}</p>
+    <h1>{{ page.title }}</h1>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <article class="article">{{ content }}</article>
+  </div>
+</section>
+{% include cta-band.html heading="Not sure where to start?" text="Tell us the decision on your desk. We will tell you what it takes to answer it." %}
