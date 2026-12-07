@@ -9,7 +9,7 @@ lang: en-GB
 # ---- Things you will fill in (leave "" to hide) ----
 email: "analytics@nettscience.com"              # your business contact email. Type it between the quotes. It then appears in the footer, contact page and privacy page.
 booking_url: ""        # paste your booking calendar link here (Calendly, Cal.com, Google Calendar). Leave "" for the email fallback.
-form_endpoint: ""      # paste your Formspree form address here, e.g. https://formspree.io/f/abcdwxyz
+form_endpoint: "https://formspree.io/f/xbgyjvzn"      # paste your Formspree form address here, e.g. https://formspree.io/f/abcdwxyz
 linkedin_url: ""       # your LinkedIn company page address
 headshot: ""           # e.g. /assets/img/raja-bhat.jpg once you upload the photo
 gtm_id: ""             # Google Tag Manager ID, e.g. GTM-XXXXXXX
