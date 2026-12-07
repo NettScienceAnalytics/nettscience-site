@@ -10,7 +10,7 @@ lang: en-GB
 email: "analytics@nettscience.com"              # your business contact email. Type it between the quotes. It then appears in the footer, contact page and privacy page.
 booking_url: "https://cal.com/nettscience-analytics-zmu3dk/30min"        # paste your booking calendar link here (Calendly, Cal.com, Google Calendar). Leave "" for the email fallback.
 form_endpoint: "https://formspree.io/f/xbgyjvzn"      # paste your Formspree form address here, e.g. https://formspree.io/f/abcdwxyz
-linkedin_url: ""       # your LinkedIn company page address
+linkedin_url: "https://www.linkedin.com/company/nettscience"       # your LinkedIn company page address
 headshot: ""           # e.g. /assets/img/raja-bhat.jpg once you upload the photo
 gtm_id: "GTM-KVCRRXZP"             # Google Tag Manager ID, e.g. GTM-XXXXXXX
 midas_url: "https://midas.nettscience.com"
